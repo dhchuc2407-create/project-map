@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>TECHMAP</title>
+    <meta name="description" content="Khảo sát hiện trường: tọa độ, ảnh đóng dấu và bản đồ tuyến." />
+    <meta name="robots" content="noindex" />
+    <meta name="theme-color" content="#06201d" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-title" content="TECHMAP" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <link rel="apple-touch-icon" href="/project-map/icon-180.png" />
+    <link rel="manifest" href="/project-map/manifest.webmanifest" />
+    <style>
+      html, body { height: 100%; margin: 0; background: #06201d; overscroll-behavior: none; }
+      body { overflow: hidden; -webkit-tap-highlight-color: transparent; -webkit-text-size-adjust: 100%; }
+      #root { display: flex; height: 100%; flex: 1; }
+      /* Safari tự phóng to trang khi ô nhập nhỏ hơn 16px */
+      input, textarea, select { font-size: 16px !important; }
+    </style>
+  <link rel="icon" href="/project-map/favicon.ico"/><link rel="preload" href="/project-map/_expo/static/css/leaflet-df687fead8c4838a4e6b8bcb2f176a0e.css" as="style">
+<link rel="stylesheet" href="/project-map/_expo/static/css/leaflet-df687fead8c4838a4e6b8bcb2f176a0e.css"></head>
+  <body>
+    <noscript>Ứng dụng cần bật JavaScript.</noscript>
+    <div id="root"></div>
+    <script>
+      if ("serviceWorker" in navigator && location.hostname !== "localhost")
+        addEventListener("load", function () { navigator.serviceWorker.register("/project-map/sw.js"); });
+    </script>
+  <script src="/project-map/_expo/static/js/web/entry-2bc3ccf06777a928832dcb52db167384.js" defer></script>
+</body>
+</html>
